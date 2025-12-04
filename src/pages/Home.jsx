@@ -5,9 +5,9 @@ import AccountMenu from "../components/AccountMenu";
 function Home() {
     return (
         <>
-        <AccountMenu />
-        <DrawerLeftMenu />
-        <CardWithMedia />
+{/*         <AccountMenu />  */}
+{/*         <DrawerLeftMenu /> */}
+{/*         <CardWithMedia /> */}
         </>
     );
 }
